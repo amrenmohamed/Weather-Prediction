@@ -1,0 +1,67 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Weather Play Predictor — ID3</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1><i class="fa-solid fa-cloud-sun"></i> Weather Play Predictor</h1>
+      <p>Decision Tree (ID3) — Predict if it’s a good day to play outside.</p>
+    </div>
+  </header>
+
+  <main class="container two-columns">
+    <!-- Left column: form -->
+    <section class="card form-card">
+      <h2><i class="fa-solid fa-pen-to-square"></i> Enter Weather Conditions</h2>
+      <div class="grid">
+        <div class="field">
+          <label><i class="fa-solid fa-sun"></i> Outlook</label>
+          <select id="outlook">
+            <option>Sunny</option><option>Overcast</option><option>Rain</option>
+          </select>
+        </div>
+        <div class="field">
+          <label><i class="fa-solid fa-temperature-high"></i> Temperature</label>
+          <select id="temperature">
+            <option>Hot</option><option>Mild</option><option>Cool</option>
+          </select>
+        </div>
+        <div class="field">
+          <label><i class="fa-solid fa-droplet"></i> Humidity</label>
+          <select id="humidity">
+            <option>High</option><option>Normal</option>
+          </select>
+        </div>
+        <div class="field">
+          <label><i class="fa-solid fa-wind"></i> Wind</label>
+          <select id="wind">
+            <option>Weak</option><option>Strong</option>
+          </select>
+        </div>
+      </div>
+      <button id="predictBtn" class="btn"><i class="fa-solid fa-play"></i> Predict</button>
+    </section>
+
+    <!-- Right column: result -->
+    <section class="card result-card">
+      <h2><i class="fa-solid fa-chart-line"></i> Result</h2>
+      <div id="result" class="result">Prediction: —</div>
+      <div id="recommendation" class="recommendation"></div>
+      <div id="path" class="path"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>🌟 Built with ID3 • Beautiful UI • Real‑time predictions</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
